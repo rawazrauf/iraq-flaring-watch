@@ -548,5 +548,5 @@ Wells mapped as areas are reduced to their centre point. Inner rings of multipol
 
 ### Updating
 
-Run the **Wells snapshot** workflow from the repo's Actions tab ("Run workflow"). It queries Overpass, and commits `data/iraq_wells.json` only if the wells or well sites changed. Live OSM mode does not fetch wells; the background always uses this snapshot.
+The **Wells snapshot** workflow runs automatically once a month (1st of the month, 03:17 UTC). It can also be run any time from the repo's Actions tab ("Run workflow"), e.g. after a mapping session. Each run is a single Overpass query for all of Iraq, and it commits `data/iraq_wells.json` only if the wells or well sites changed. Live OSM mode does not fetch wells; the background always uses this snapshot.
 

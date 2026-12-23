@@ -1,9 +1,12 @@
 # Refreshes data/iraq_wells.json (oil wells + well sites from OpenStreetMap).
-# Run it from the Actions tab: "Wells snapshot" -> "Run workflow".
-# It also runs by itself whenever the snapshot script or this file changes.
+# Runs once a month (1st of the month, 03:17 UTC), and on demand from the Actions tab:
+# "Wells snapshot" -> "Run workflow". It also runs when the snapshot script or this file changes.
+# Each run is one Overpass query for all of Iraq; it commits only if wells or sites changed.
 name: Wells snapshot
 
 on:
+  schedule:
+    - cron: "17 3 1 * *"
   workflow_dispatch:
   push:
     paths:
