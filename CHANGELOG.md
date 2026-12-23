@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23 (later)
+- Wells and well sites now show only on the satellite backgrounds (High Resolution Satellite, Satellite Archive, Sentinel-2 Cloudless). Hidden on Night Lights, Dark Canvas and OpenStreetMap (which already draws well sites). Build 2026.12.23.b
+
 ## 2026-12-23
 - **Oil wells and well sites in the background.** From zoom 11 the map draws every `man_made=petroleum_well` and `industrial=wellsite` mapped in OpenStreetMap, faintly and under all other layers. It is part of the background: no menu entry, not clickable, and it never blocks clicks on flares or other layers. Data is downloaded only the first time a visitor zooms in
 - New `tools/wells_snapshot.py` and a "Wells snapshot" GitHub Action that refresh `data/iraq_wells.json` from Overpass on demand

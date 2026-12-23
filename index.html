@@ -485,7 +485,7 @@
                     © <a href="https://www.openstreetmap.org/copyright" target="_blank" class="hover:underline">OpenStreetMap contributors</a> <br>
                     <a href="https://www.worldbank.org/en/programs/gasflaringreduction/global-flaring-data" target="_blank" class="hover:underline text-gray-600">World Bank GGFR Global Flaring Data 2025</a>
                 </p>
-                <p class="text-[9px] text-gray-700 font-mono mt-1.5">build 2026.12.23.a</p>
+                <p class="text-[9px] text-gray-700 font-mono mt-1.5">build 2026.12.23.b</p>
             </div>
         
         </aside>
@@ -509,7 +509,7 @@
     <script>
         /* ============================================================
            Iraq Flaring Watch — iraqflaringwatch.com
-           Build: 2026.12.23.a
+           Build: 2026.12.23.b
            Last updated: 23 December 2026
            ============================================================ */
         /* ------------------------------------------------------------
@@ -1045,10 +1045,13 @@
             // ---- Background context: oil wells and well sites from OpenStreetMap ----
             // Part of the background, not a layer: no menu entry, no legend, not clickable.
             // man_made=petroleum_well (dots) and industrial=wellsite (outlines), from the snapshot
-            // data/iraq_wells.json (refreshed by the "Wells snapshot" GitHub Action). Loaded only the
-            // first time someone zooms in to WELLS_MIN_ZOOM, so country-level visitors never download it.
+            // data/iraq_wells.json (refreshed by the "Wells snapshot" GitHub Action). Shown only on the
+            // imagery backgrounds (WELLS_BASEMAPS): OpenStreetMap already draws well sites itself, and on
+            // Night Lights / Dark Canvas it is clutter. Loaded only the first time it is actually needed
+            // (imagery background + zoom >= WELLS_MIN_ZOOM), so most visitors never download it.
             const WELLS_URL = 'https://raw.githubusercontent.com/rawazrauf/iraq-flaring-watch/main/data/iraq_wells.json';
             const WELLS_MIN_ZOOM = 11;
+            const WELLS_BASEMAPS = ['satellite', 'clarity', 's2cloudless'];
             const contextRenderer = L.canvas({ pane: 'contextPane', padding: 0.3 });
             let wellsLayer = null, wellsLoading = false;
             function buildWellsLayer(d) {
@@ -1066,7 +1069,7 @@
                 return group;
             }
             function updateWellsContext() {
-                const show = map.getZoom() >= WELLS_MIN_ZOOM;
+                const show = map.getZoom() >= WELLS_MIN_ZOOM && WELLS_BASEMAPS.includes(currentBaseMapType);
                 if (show && !wellsLayer) {
                     if (wellsLoading) return;
                     wellsLoading = true;
@@ -1080,7 +1083,7 @@
                 if (show && !map.hasLayer(wellsLayer)) wellsLayer.addTo(map);
                 else if (!show && map.hasLayer(wellsLayer)) map.removeLayer(wellsLayer);
             }
-            map.on('zoomend', updateWellsContext);
+            map.on('zoomend moveend', updateWellsContext);  // changeBaseMap() fires moveend
             updateWellsContext();
         
             markerClusterGroup = L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 40 });
