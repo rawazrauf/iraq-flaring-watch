@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23 (evening, 2)
+- **Monthly OSM flare backup.** A new "Flares backup" GitHub Action saves every `man_made=flare` in Iraq to `data/osm/` on the 1st of each month, as OSM XML (for JOSM and restoring vandalised data) and GeoJSON (for QGIS and other GIS tools), with a dated copy per month. README has a new "Download the data" section. The map's own `data/query` snapshot is unchanged
+
 ## 2026-12-23 (evening)
 - The wells snapshot now refreshes automatically once a month (1st of the month), as well as on demand
 

@@ -86,6 +86,25 @@ CH₄ and CO₂ plumes detected by Carbon Mapper's Tanager satellite, shown with
 
 ---
 
+## Download the data
+
+A backup of every gas flare mapped in OpenStreetMap in Iraq (`man_made=flare`) is saved to this repo on the 1st of each month:
+
+| File | Format | Use it for |
+|---|---|---|
+| [`data/osm/iraq_flares.geojson`](data/osm/iraq_flares.geojson) | GeoJSON | QGIS, ArcGIS, Python, any GIS tool |
+| [`data/osm/iraq_flares.osm`](data/osm/iraq_flares.osm) | OSM XML (with IDs, versions, editors) | JOSM, checking or restoring OSM data |
+| `data/osm/archive/YYYY-MM/` | both of the above | the snapshot from a given month |
+
+**In QGIS:** Layer → Add Layer → Add Vector Layer → Source type **Protocol: HTTP(S), cloud, etc.** → paste
+`https://raw.githubusercontent.com/rawazrauf/iraq-flaring-watch/main/data/osm/iraq_flares.geojson`
+
+The GeoJSON has one feature per flare with its OSM type, ID, link, version, last-edit time, changeset and all its tags. Editor names are only in the `.osm` file.
+
+The data is © OpenStreetMap contributors and available under the [Open Database License](https://www.openstreetmap.org/copyright). If you use it, credit "© OpenStreetMap contributors".
+
+---
+
 ## Economic methodology
 
 Wasted gas value is estimated at **$3.50/MMBtu** (conservative global benchmark).
@@ -111,9 +130,10 @@ Full details in [DATA_METHODOLOGY.md](DATA_METHODOLOGY.md).
 |---|---|
 | `index.html` | The whole web map (single file, no build step) |
 | `tracker.html` | Searchable flare tracker table (test page) |
+| `data/osm/` | Monthly backup of Iraq's OSM gas flares (GeoJSON + OSM XML, with a dated archive) |
 | `data/` | Datasets the map loads: OSM flare snapshot (`query`), population, World Bank volumes, Tanager plumes, VIIRS status, tracker data |
 | `tools/` | Scripts and notebooks that regenerate the files in `data/` (see [DATA_METHODOLOGY.md](DATA_METHODOLOGY.md)) |
-| `.github/workflows/` | The "Wells snapshot" job that refreshes `data/iraq_wells.json` from OpenStreetMap (monthly, or on demand) |
+| `.github/workflows/` | The "Wells snapshot" job that refreshes `data/iraq_wells.json` from OpenStreetMap (monthly, or on demand), and the "Flares backup" job that writes `data/osm/` |
 | `images/` | Screenshots and charts used in this README, the OSM diary post and link previews |
 | `locales/` | Translation files managed on Weblate (`en.json` is the source) |
 
