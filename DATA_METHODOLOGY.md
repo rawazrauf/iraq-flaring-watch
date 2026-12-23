@@ -524,7 +524,7 @@ This is a background only. Bright spots include cities, roads and greenhouses as
 **Source:** OpenStreetMap via Overpass API  
 **Tags:** `man_made=petroleum_well` (wells) and `industrial=wellsite` (well-site areas, usually with `landuse=industrial`)  
 **Coverage:** All of Iraq  
-**Shown:** from zoom 11, as part of the background (not a layer, not clickable)
+**Shown:** from zoom 11, on the three imagery backgrounds only (High Resolution Satellite, Satellite Archive, Sentinel-2 Cloudless), as part of the background (not a layer, not clickable). It is hidden on Night Lights and Dark Canvas, and on OpenStreetMap, which already draws well sites itself
 
 The map draws every mapped oil well as a small dot and every well site as a faint outline under the flares, so a flare can be read against the field and pad it sits on. It is context only: no figures on the site are calculated from it.
 
