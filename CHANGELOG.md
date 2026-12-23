@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23
+- **Oil wells and well sites in the background.** From zoom 11 the map draws every `man_made=petroleum_well` and `industrial=wellsite` mapped in OpenStreetMap, faintly and under all other layers. It is part of the background: no menu entry, not clickable, and it never blocks clicks on flares or other layers. Data is downloaded only the first time a visitor zooms in
+- New `tools/wells_snapshot.py` and a "Wells snapshot" GitHub Action that refresh `data/iraq_wells.json` from Overpass on demand
+- Build 2026.12.23.a
+
 ## 2026-11-18 (later)
 - Repository reorganised into folders: datasets in `data/`, scripts and notebooks in `tools/`, screenshots in `images/`. The site, tracker, README, methodology and tools all point to the new paths. `carbon_mapper_query` and `worldpop_colab` gained a `.py` extension
 - Old raw GitHub links to the data files (e.g. `…/main/query`) no longer work; use `…/main/data/query`. `Iraq Flaring Watch.jpeg` is now `images/iraq-flaring-watch-mobile.jpeg`, and `iraq-osm-flares-history.png` is in `images/`; the OSM diary post links were updated to match
