@@ -1,0 +1,46 @@
+# Monthly backup of Iraq's gas flares from OpenStreetMap (man_made=flare).
+# Writes data/osm/iraq_flares.osm + .geojson and a dated copy in data/osm/archive/YYYY-MM/.
+# Runs on the 1st of each month at 03:41 UTC, on demand ("Flares backup" -> "Run workflow"),
+# and when the backup script or this file changes. One Overpass query per run;
+# commits only if the flare data changed. Does NOT touch the map's data/query snapshot.
+name: Flares backup
+
+on:
+  schedule:
+    - cron: "41 3 1 * *"
+  workflow_dispatch:
+  push:
+    branches: [main]   # new feature branches would otherwise trigger a needless Overpass query
+    paths:
+      - tools/flares_backup.py
+      - .github/workflows/flares-backup.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: flares-backup-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Query Overpass
+        run: python3 tools/flares_backup.py
+      - name: Commit if changed
+        run: |
+          git add -A data/osm
+          if git diff --cached --quiet; then
+            echo "No change to the flare backup."
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Monthly flare backup (OpenStreetMap)"
+          git push

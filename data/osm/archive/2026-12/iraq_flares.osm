@@ -1,0 +1,1359 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-12-23T12:09:48Z" areas="2026-12-23T07:38:36Z"/>
+
+  <node id="2862208161" lat="35.3766436" lon="44.2142736" version="1" timestamp="2014-05-16T14:41:17Z" changeset="22372932" uid="1514872" user="Léo_M">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="2862208162" lat="35.3821309" lon="44.2169451" version="1" timestamp="2014-05-16T14:41:17Z" changeset="22372932" uid="1514872" user="Léo_M">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="2862208164" lat="35.3857173" lon="44.2181396" version="1" timestamp="2014-05-16T14:41:17Z" changeset="22372932" uid="1514872" user="Léo_M">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="2862208179" lat="35.4185248" lon="44.2200409" version="2" timestamp="2019-10-13T22:55:09Z" changeset="75636449" uid="5663583" user="Renas Azad">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="2862208180" lat="35.4200441" lon="44.2188886" version="2" timestamp="2019-10-13T22:55:09Z" changeset="75636449" uid="5663583" user="Renas Azad">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="2862208181" lat="35.4870688" lon="44.1546674" version="2" timestamp="2026-05-19T11:34:11Z" changeset="182875174" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="2884202134" lat="35.4081120" lon="44.2236181" version="1" timestamp="2014-05-27T20:48:52Z" changeset="22589674" uid="1815550" user="__azertyuiop__">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="2889787022" lat="35.5267148" lon="44.3437298" version="1" timestamp="2014-05-30T19:58:16Z" changeset="22645158" uid="1534637" user="MarTintamarre">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="2889787023" lat="35.5256582" lon="44.3446525" version="1" timestamp="2014-05-30T19:58:16Z" changeset="22645158" uid="1534637" user="MarTintamarre">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="2889787024" lat="35.5270553" lon="44.3418201" version="2" timestamp="2019-10-30T20:23:59Z" changeset="76413974" uid="5663583" user="Renas Azad">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="2889787031" lat="35.5308889" lon="44.3395077" version="2" timestamp="2019-10-14T08:02:50Z" changeset="75648202" uid="5663583" user="Renas Azad">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="2889787032" lat="35.5317159" lon="44.3401108" version="2" timestamp="2019-10-14T08:02:50Z" changeset="75648202" uid="5663583" user="Renas Azad">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="2889787033" lat="35.5303154" lon="44.3397283" version="1" timestamp="2014-05-30T19:58:16Z" changeset="22645158" uid="1534637" user="MarTintamarre">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="2889787034" lat="35.5336768" lon="44.3380922" version="1" timestamp="2014-05-30T19:58:16Z" changeset="22645158" uid="1534637" user="MarTintamarre">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="2889787035" lat="35.5340115" lon="44.3375355" version="2" timestamp="2019-10-14T08:02:50Z" changeset="75648202" uid="5663583" user="Renas Azad">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="3075325700" lat="35.6288972" lon="44.0094825" version="2" timestamp="2026-06-02T19:18:57Z" changeset="183561366" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="4557511170" lat="35.5110478" lon="44.3753010" version="3" timestamp="2019-10-30T19:49:55Z" changeset="76412821" uid="5663583" user="Renas Azad">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="5299394856" lat="30.5304666" lon="47.5986528" version="2" timestamp="2025-08-16T12:19:24Z" changeset="170520795" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="5299394857" lat="30.5288678" lon="47.5995111" version="2" timestamp="2025-08-16T12:19:24Z" changeset="170520795" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+    <tag k="substance" v="oil"/>
+  </node>
+  <node id="5299394858" lat="30.5293761" lon="47.5997364" version="2" timestamp="2025-08-16T12:19:24Z" changeset="170520795" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="5299394859" lat="30.5317326" lon="47.5980520" version="2" timestamp="2025-08-16T12:19:24Z" changeset="170520795" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="5299532779" lat="30.2730966" lon="47.7417728" version="1" timestamp="2017-12-22T16:15:00Z" changeset="54844693" uid="657581" user="Hendrikklaas">
+    <tag k="man_made" v="flare"/>
+    <tag k="source" v="DigitalGlobal Premium Image 22-12-17"/>
+  </node>
+  <node id="5299532781" lat="30.2745606" lon="47.7409628" version="1" timestamp="2017-12-22T16:15:00Z" changeset="54844693" uid="657581" user="Hendrikklaas">
+    <tag k="man_made" v="flare"/>
+    <tag k="source" v="DigitalGlobal Premium Image 22-12-17"/>
+  </node>
+  <node id="5299532784" lat="30.2743767" lon="47.7431714" version="3" timestamp="2026-06-02T15:05:16Z" changeset="183551427" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="source" v="DigitalGlobal Premium Image 22-12-17"/>
+  </node>
+  <node id="5299532786" lat="30.2760131" lon="47.7424148" version="3" timestamp="2026-06-02T14:20:34Z" changeset="183549420" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="source" v="DigitalGlobal Premium Image 22-12-17"/>
+  </node>
+  <node id="5299532793" lat="30.2732311" lon="47.7437373" version="3" timestamp="2026-06-01T10:47:38Z" changeset="183491548" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="source" v="DigitalGlobal Premium Image 22-12-17"/>
+  </node>
+  <node id="5385397091" lat="35.5640166" lon="44.2846027" version="2" timestamp="2026-06-06T23:26:47Z" changeset="183759069" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="6373247748" lat="35.9811980" lon="43.7682060" version="2" timestamp="2022-08-06T06:20:00Z" changeset="124547611" uid="550560" user="OSMuser111107">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="6373249899" lat="35.9813955" lon="43.7697572" version="2" timestamp="2022-08-06T06:20:00Z" changeset="124547611" uid="550560" user="OSMuser111107">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="6861054614" lat="35.2466323" lon="44.4311586" version="3" timestamp="2021-02-18T14:45:43Z" changeset="99531698" uid="5663583" user="Renas Azad">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="6861079495" lat="35.2460835" lon="44.4305071" version="3" timestamp="2021-02-18T14:45:43Z" changeset="99531698" uid="5663583" user="Renas Azad">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="6875025865" lat="35.1378701" lon="44.8258245" version="3" timestamp="2019-10-23T20:15:12Z" changeset="76123001" uid="5663583" user="Renas Azad">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="6877346779" lat="35.5310451" lon="44.3402713" version="1" timestamp="2019-10-14T08:02:50Z" changeset="75648202" uid="5663583" user="Renas Azad">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="6877663240" lat="35.2545271" lon="44.4221718" version="1" timestamp="2019-10-14T10:13:56Z" changeset="75655530" uid="5663583" user="Renas Azad">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="6877663242" lat="35.2538396" lon="44.4224185" version="1" timestamp="2019-10-14T10:13:56Z" changeset="75655530" uid="5663583" user="Renas Azad">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="6880497191" lat="35.6623430" lon="43.9652857" version="1" timestamp="2019-10-15T05:00:55Z" changeset="75697110" uid="5663583" user="Renas Azad">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="6932961054" lat="35.5273597" lon="44.3429801" version="1" timestamp="2019-10-30T20:23:59Z" changeset="76413974" uid="5663583" user="Renas Azad">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="7274756486" lat="35.9686215" lon="43.7649555" version="2" timestamp="2022-08-06T06:20:00Z" changeset="124547611" uid="550560" user="OSMuser111107">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="7561991759" lat="35.4594867" lon="44.4198703" version="5" timestamp="2020-07-12T08:03:03Z" changeset="87870720" uid="5663583" user="Renas Azad">
+    <tag k="man_made" v="flare"/>
+    <tag k="name" v="ئاگری شۆرجە"/>
+  </node>
+  <node id="8436362116" lat="30.1646335" lon="47.4132677" version="2" timestamp="2026-06-05T11:11:13Z" changeset="183689821" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="8436396117" lat="30.1655153" lon="47.4134546" version="2" timestamp="2026-06-05T11:11:13Z" changeset="183689821" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="8436396118" lat="30.1665881" lon="47.4146125" version="2" timestamp="2026-06-05T11:11:13Z" changeset="183689821" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="8436396119" lat="30.1676736" lon="47.4162542" version="2" timestamp="2026-06-05T11:11:13Z" changeset="183689821" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="8436396177" lat="30.1673282" lon="47.4160239" version="2" timestamp="2026-06-05T11:11:13Z" changeset="183689821" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="8436396178" lat="30.1679677" lon="47.4153373" version="2" timestamp="2026-06-05T11:11:13Z" changeset="183689821" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="8436396179" lat="30.1735359" lon="47.4092247" version="2" timestamp="2026-06-05T11:11:13Z" changeset="183689821" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="8436396180" lat="30.1730481" lon="47.4095043" version="2" timestamp="2026-06-05T11:11:13Z" changeset="183689821" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="8764870123" lat="36.8689975" lon="43.4886347" version="1" timestamp="2021-05-25T13:54:45Z" changeset="105296840" uid="5663583" user="Renas Azad">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="9186754059" lat="33.0303033" lon="46.0158759" version="1" timestamp="2021-10-20T09:37:04Z" changeset="112735059" uid="18069" user="Claudius Henrichs">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="9186754060" lat="33.0295992" lon="46.0145852" version="2" timestamp="2026-05-25T14:42:16Z" changeset="183162002" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="9934980916" lat="35.9672403" lon="43.7670186" version="2" timestamp="2025-10-06T21:59:25Z" changeset="172935248" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="9934981021" lat="35.9806127" lon="43.7695941" version="1" timestamp="2022-08-06T06:20:00Z" changeset="124547611" uid="550560" user="OSMuser111107">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="9934981049" lat="35.9993185" lon="43.7620205" version="1" timestamp="2022-08-06T06:20:00Z" changeset="124547611" uid="550560" user="OSMuser111107">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="9934981050" lat="35.9978888" lon="43.7626259" version="2" timestamp="2025-07-21T07:02:35Z" changeset="169226415" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="website" v="https://data.carbonmapper.org/?instruments=tan&amp;details=CO2_1A1_250m_43.77300_35.97293%3Finstruments%3Dtan%26status%3Dnot_deleted&amp;plume_id=tan20250609t083616c06s4001-B#14.03/35.97285/43.77935"/>
+  </node>
+  <node id="9934981051" lat="35.9980942" lon="43.7630067" version="2" timestamp="2025-07-21T07:02:35Z" changeset="169226415" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="website" v="https://data.carbonmapper.org/?instruments=tan&amp;details=CO2_1A1_250m_43.77300_35.97293%3Finstruments%3Dtan%26status%3Dnot_deleted&amp;plume_id=tan20250609t083616c06s4001-B#14.03/35.97285/43.77935"/>
+  </node>
+  <node id="9934981052" lat="35.9982126" lon="43.7609660" version="2" timestamp="2025-07-21T05:56:54Z" changeset="169224351" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="website" v="https://data.carbonmapper.org/?instruments=tan&amp;details=CO2_other_250m_43.76060_35.99622%3Finstruments%3Dtan%26status%3Dnot_deleted&amp;plume_id=tan20250324t082617c00s4001-A#13.13/35.99563/43.7668"/>
+  </node>
+  <node id="9935086317" lat="35.9521736" lon="43.7341934" version="2" timestamp="2026-05-19T11:53:05Z" changeset="182876012" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="9935086406" lat="36.0184803" lon="43.6821592" version="2" timestamp="2025-10-06T22:32:48Z" changeset="172935829" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="10752205560" lat="30.2768877" lon="47.7186267" version="1" timestamp="2023-03-22T04:21:27Z" changeset="133963140" uid="803459" user="Asterix200">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="10752205563" lat="30.2762706" lon="47.7192318" version="1" timestamp="2023-03-22T04:21:27Z" changeset="133963140" uid="803459" user="Asterix200">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="10771692717" lat="34.7541607" lon="45.1507928" version="2" timestamp="2023-12-06T09:30:59Z" changeset="144820938" uid="5663583" user="Renas Azad">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="11012653420" lat="34.7574344" lon="45.1517941" version="1" timestamp="2023-06-28T16:27:28Z" changeset="137886487" uid="5663583" user="Renas Azad">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="11012653421" lat="34.7573657" lon="45.1528038" version="1" timestamp="2023-06-28T16:27:28Z" changeset="137886487" uid="5663583" user="Renas Azad">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="11012653422" lat="34.7562934" lon="45.1522345" version="1" timestamp="2023-06-28T16:27:28Z" changeset="137886487" uid="5663583" user="Renas Azad">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="11397550255" lat="34.7550139" lon="45.1539559" version="1" timestamp="2023-12-06T09:30:59Z" changeset="144820938" uid="5663583" user="Renas Azad">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="12149883784" lat="32.1179413" lon="47.4102729" version="1" timestamp="2024-09-01T15:27:40Z" changeset="156059859" uid="4293344" user="Maytham">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="12901439088" lat="30.3143638" lon="47.3485361" version="2" timestamp="2026-06-05T11:06:09Z" changeset="183689565" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="12901439089" lat="30.3144468" lon="47.3489166" version="2" timestamp="2026-06-05T11:06:09Z" changeset="183689565" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="12901439090" lat="30.3142781" lon="47.3492056" version="2" timestamp="2026-06-05T11:06:09Z" changeset="183689565" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="12901470807" lat="30.3590125" lon="47.3393207" version="2" timestamp="2026-06-02T15:20:22Z" changeset="183552115" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="12901470810" lat="30.3578396" lon="47.3390438" version="2" timestamp="2026-06-02T15:20:22Z" changeset="183552115" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13009643257" lat="32.3683193" lon="47.4057040" version="2" timestamp="2026-06-09T06:16:56Z" changeset="183857881" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13009643258" lat="32.3685932" lon="47.4058964" version="2" timestamp="2026-06-09T06:16:56Z" changeset="183857881" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13011675167" lat="32.1069279" lon="47.5506797" version="1" timestamp="2025-07-19T13:41:03Z" changeset="169152581" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13011675168" lat="32.1074961" lon="47.5500934" version="1" timestamp="2025-07-19T13:41:03Z" changeset="169152581" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13011726439" lat="32.1783848" lon="47.5204596" version="1" timestamp="2025-07-19T14:19:12Z" changeset="169154300" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13011766752" lat="31.6757106" lon="47.4358387" version="2" timestamp="2026-04-03T22:54:46Z" changeset="180833340" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13012226562" lat="32.0601827" lon="47.4466415" version="1" timestamp="2025-07-19T20:39:06Z" changeset="169170059" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13012331383" lat="32.1291485" lon="47.4090126" version="1" timestamp="2025-07-19T21:39:58Z" changeset="169171949" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014224888" lat="30.6157887" lon="47.3252762" version="1" timestamp="2025-07-20T19:48:28Z" changeset="169212576" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014224889" lat="30.6155141" lon="47.3256760" version="1" timestamp="2025-07-20T19:48:28Z" changeset="169212576" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014224890" lat="30.6106158" lon="47.3250621" version="1" timestamp="2025-07-20T19:48:28Z" changeset="169212576" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014224891" lat="30.6104187" lon="47.3263413" version="1" timestamp="2025-07-20T19:48:28Z" changeset="169212576" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014224892" lat="30.6097626" lon="47.3273934" version="1" timestamp="2025-07-20T19:48:28Z" changeset="169212576" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014224893" lat="30.6087885" lon="47.3343547" version="1" timestamp="2025-07-20T19:48:28Z" changeset="169212576" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014262393" lat="30.6875670" lon="47.3300835" version="1" timestamp="2025-07-20T19:48:28Z" changeset="169212576" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014262394" lat="30.6871718" lon="47.3299012" version="1" timestamp="2025-07-20T19:48:28Z" changeset="169212576" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014262395" lat="30.6867841" lon="47.3295803" version="1" timestamp="2025-07-20T19:48:28Z" changeset="169212576" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014262396" lat="30.6853008" lon="47.3283257" version="1" timestamp="2025-07-20T19:48:28Z" changeset="169212576" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014262566" lat="30.5619702" lon="47.3290837" version="2" timestamp="2025-11-13T06:58:33Z" changeset="174589672" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014262567" lat="30.5619968" lon="47.3293665" version="2" timestamp="2025-11-13T06:58:33Z" changeset="174589672" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014262568" lat="30.5685333" lon="47.3134595" version="1" timestamp="2025-07-20T19:48:28Z" changeset="169212576" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014262569" lat="30.5684890" lon="47.3141058" version="1" timestamp="2025-07-20T19:48:28Z" changeset="169212576" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014262570" lat="30.5684840" lon="47.3145635" version="1" timestamp="2025-07-20T19:48:28Z" changeset="169212576" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014262571" lat="30.5674809" lon="47.3153041" version="1" timestamp="2025-07-20T19:48:28Z" changeset="169212576" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014262572" lat="30.5669451" lon="47.3167843" version="1" timestamp="2025-07-20T19:48:28Z" changeset="169212576" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014262573" lat="30.5668932" lon="47.3174958" version="1" timestamp="2025-07-20T19:48:28Z" changeset="169212576" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014262574" lat="30.5668271" lon="47.3181212" version="1" timestamp="2025-07-20T19:48:28Z" changeset="169212576" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014262580" lat="30.5576248" lon="47.3438235" version="1" timestamp="2025-07-20T19:48:28Z" changeset="169212576" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014908689" lat="31.0263217" lon="47.2838729" version="1" timestamp="2025-07-21T07:02:35Z" changeset="169226415" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="website" v="https://data.carbonmapper.org/?instruments=tan&amp;details=CO2_1A1_250m_47.28680_31.02374%3Finstruments%3Dtan%26status%3Dnot_deleted&amp;plume_id=tan20250301t081147c00s4001-A#14.09/31.02348/47.29686"/>
+  </node>
+  <node id="13014908691" lat="30.8826418" lon="47.3319429" version="1" timestamp="2025-07-21T07:02:35Z" changeset="169226415" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="website" v="https://data.carbonmapper.org/?instruments=tan&amp;details=CO2_1A1_250m_47.34098_30.87807%3Finstruments%3Dtan%26status%3Dnot_deleted&amp;plume_id=tan20250301t081147c00s4001-B#14.08/30.87645/47.35523"/>
+  </node>
+  <node id="13014908692" lat="30.8820901" lon="47.3318772" version="1" timestamp="2025-07-21T07:02:35Z" changeset="169226415" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014908693" lat="30.8815981" lon="47.3320218" version="1" timestamp="2025-07-21T07:02:35Z" changeset="169226415" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014908694" lat="30.8824982" lon="47.3340616" version="1" timestamp="2025-07-21T07:02:35Z" changeset="169226415" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014908695" lat="30.8846983" lon="47.3349994" version="1" timestamp="2025-07-21T07:02:35Z" changeset="169226415" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014928001" lat="30.3563841" lon="47.3381336" version="2" timestamp="2026-06-02T15:20:22Z" changeset="183552115" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="website" v="https://data.carbonmapper.org/?instruments=tan&amp;details=CH4_1B2_250m_47.34029_30.35675%3Finstruments%3Dtan%26status%3Dnot_deleted&amp;plume_id=tan20250301t081147c00s4001-B#15/30.35677/47.34568"/>
+  </node>
+  <node id="13014928002" lat="30.3567486" lon="47.3395982" version="1" timestamp="2025-07-21T07:02:35Z" changeset="169226415" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="website" v="https://data.carbonmapper.org/?instruments=tan&amp;details=CH4_1B2_250m_47.34029_30.35675%3Finstruments%3Dtan%26status%3Dnot_deleted&amp;plume_id=tan20250301t081147c00s4001-B#15/30.35677/47.34568"/>
+  </node>
+  <node id="13014928003" lat="30.3573351" lon="47.3408981" version="2" timestamp="2026-06-02T15:20:22Z" changeset="183552115" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="website" v="https://data.carbonmapper.org/?instruments=tan&amp;details=CH4_1B2_250m_47.34029_30.35675%3Finstruments%3Dtan%26status%3Dnot_deleted&amp;plume_id=tan20250301t081147c00s4001-B#15/30.35677/47.34568"/>
+  </node>
+  <node id="13014928004" lat="30.3595869" lon="47.3394631" version="1" timestamp="2025-07-21T07:02:35Z" changeset="169226415" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014928005" lat="30.3595702" lon="47.3408601" version="2" timestamp="2026-06-02T15:20:22Z" changeset="183552115" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="website" v="https://data.carbonmapper.org/?instruments=tan&amp;details=CH4_1B2_250m_47.34029_30.35675%3Finstruments%3Dtan%26status%3Dnot_deleted&amp;plume_id=tan20250301t081147c00s4001-B#15/30.35677/47.34568"/>
+  </node>
+  <node id="13014928023" lat="30.2777913" lon="47.3608762" version="2" timestamp="2026-01-16T12:12:45Z" changeset="177295786" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="website" v="https://data.carbonmapper.org/?instruments=tan&amp;details=CH4_1B2_250m_47.36511_30.27631%3Finstruments%3Dtan%26status%3Dnot_deleted&amp;plume_id=tan20250301t081147c00s4001-B#15/30.27632/47.37049"/>
+  </node>
+  <node id="13014928024" lat="30.2791485" lon="47.3614444" version="2" timestamp="2026-01-16T12:12:45Z" changeset="177295786" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="website" v="https://data.carbonmapper.org/?instruments=tan&amp;details=CH4_1B2_250m_47.36511_30.27631%3Finstruments%3Dtan%26status%3Dnot_deleted&amp;plume_id=tan20250301t081147c00s4001-B#15/30.27632/47.37049"/>
+  </node>
+  <node id="13014928025" lat="30.2791298" lon="47.3619605" version="1" timestamp="2025-07-21T07:02:35Z" changeset="169226415" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="website" v="https://data.carbonmapper.org/?instruments=tan&amp;details=CH4_1B2_250m_47.36511_30.27631%3Finstruments%3Dtan%26status%3Dnot_deleted&amp;plume_id=tan20250301t081147c00s4001-B#15/30.27632/47.37049"/>
+  </node>
+  <node id="13014928026" lat="30.2808004" lon="47.3627891" version="1" timestamp="2025-07-21T07:02:35Z" changeset="169226415" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="website" v="https://data.carbonmapper.org/?instruments=tan&amp;details=CH4_1B2_250m_47.36511_30.27631%3Finstruments%3Dtan%26status%3Dnot_deleted&amp;plume_id=tan20250301t081147c00s4001-B#15/30.27632/47.37049"/>
+  </node>
+  <node id="13014928027" lat="30.2839101" lon="47.3618792" version="1" timestamp="2025-07-21T07:02:35Z" changeset="169226415" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="website" v="https://data.carbonmapper.org/?instruments=tan&amp;details=CH4_1B2_250m_47.36511_30.27631%3Finstruments%3Dtan%26status%3Dnot_deleted&amp;plume_id=tan20250301t081147c00s4001-B#15/30.27632/47.37049"/>
+  </node>
+  <node id="13014928028" lat="30.2812475" lon="47.3498859" version="1" timestamp="2025-07-21T07:02:35Z" changeset="169226415" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="website" v="https://data.carbonmapper.org/?instruments=tan&amp;details=CH4_1B2_250m_47.36511_30.27631%3Finstruments%3Dtan%26status%3Dnot_deleted&amp;plume_id=tan20250301t081147c00s4001-B#15/30.27632/47.37049"/>
+  </node>
+  <node id="13014928030" lat="30.2081799" lon="47.3936075" version="1" timestamp="2025-07-21T07:02:35Z" changeset="169226415" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014928031" lat="30.2104529" lon="47.3933959" version="1" timestamp="2025-07-21T07:02:35Z" changeset="169226415" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13014928032" lat="30.2106650" lon="47.3951124" version="1" timestamp="2025-07-21T07:02:35Z" changeset="169226415" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13015737121" lat="37.0807063" lon="42.4966067" version="1" timestamp="2025-07-21T15:52:57Z" changeset="169251886" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13015737122" lat="37.0804866" lon="42.4979275" version="1" timestamp="2025-07-21T15:52:57Z" changeset="169251886" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13015737147" lat="37.0781909" lon="42.5579717" version="1" timestamp="2025-07-21T15:52:57Z" changeset="169251886" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13015930712" lat="35.5831121" lon="44.2504677" version="2" timestamp="2026-06-09T06:50:49Z" changeset="183858816" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13015988878" lat="33.0479367" lon="46.1129621" version="1" timestamp="2025-07-21T18:36:42Z" changeset="169258884" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13059447054" lat="32.4537166" lon="47.2982137" version="1" timestamp="2025-08-09T10:57:19Z" changeset="170195662" uid="7417640" user="iSumeri">
+    <tag k="height" v="10"/>
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13067365900" lat="30.7124345" lon="46.6919542" version="1" timestamp="2025-08-12T20:24:57Z" changeset="170360552" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13072785199" lat="30.5592278" lon="46.7042854" version="1" timestamp="2025-08-15T16:11:45Z" changeset="170488342" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13072785207" lat="30.5604236" lon="46.7045228" version="1" timestamp="2025-08-15T16:11:45Z" changeset="170488342" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13072785211" lat="30.5587320" lon="46.7039146" version="1" timestamp="2025-08-15T16:11:45Z" changeset="170488342" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13072785214" lat="30.3518539" lon="46.8382683" version="1" timestamp="2025-08-15T16:11:45Z" changeset="170488342" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13072785217" lat="30.3514238" lon="46.8384609" version="1" timestamp="2025-08-15T16:11:45Z" changeset="170488342" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13072785220" lat="30.3522057" lon="46.8379625" version="1" timestamp="2025-08-15T16:11:45Z" changeset="170488342" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13074203842" lat="30.5242492" lon="47.6131955" version="2" timestamp="2026-06-05T20:00:17Z" changeset="183713452" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13074203843" lat="30.5234090" lon="47.6113020" version="2" timestamp="2026-06-05T20:09:10Z" changeset="183713656" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13074203844" lat="30.5231540" lon="47.6098206" version="2" timestamp="2026-06-05T20:00:17Z" changeset="183713452" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13074203845" lat="30.5251534" lon="47.6087145" version="2" timestamp="2026-06-05T20:00:17Z" changeset="183713452" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13074203846" lat="30.5259883" lon="47.6097062" version="2" timestamp="2026-06-05T20:00:17Z" changeset="183713452" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13074203847" lat="30.5268744" lon="47.6116928" version="2" timestamp="2026-06-05T20:00:17Z" changeset="183713452" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13086594429" lat="30.5642900" lon="47.1031761" version="1" timestamp="2025-08-21T10:54:23Z" changeset="170772131" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13086594430" lat="30.5640004" lon="47.1035123" version="1" timestamp="2025-08-21T10:54:23Z" changeset="170772131" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13086594431" lat="30.5634729" lon="47.1040653" version="1" timestamp="2025-08-21T10:54:23Z" changeset="170772131" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13086594432" lat="30.5631962" lon="47.1043866" version="1" timestamp="2025-08-21T10:54:23Z" changeset="170772131" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13097098897" lat="30.4203059" lon="47.6057629" version="1" timestamp="2025-08-25T20:21:18Z" changeset="170996573" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13097098898" lat="30.4202526" lon="47.6059905" version="1" timestamp="2025-08-25T20:21:18Z" changeset="170996573" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13097098899" lat="30.4186922" lon="47.6088161" version="1" timestamp="2025-08-25T20:21:18Z" changeset="170996573" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13097098900" lat="30.4183748" lon="47.6090199" version="1" timestamp="2025-08-25T20:21:18Z" changeset="170996573" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13097109501" lat="30.4179646" lon="47.6093370" version="1" timestamp="2025-08-25T20:21:18Z" changeset="170996573" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13097109502" lat="30.4175886" lon="47.6095635" version="1" timestamp="2025-08-25T20:21:18Z" changeset="170996573" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13100292088" lat="30.5225540" lon="47.3179008" version="1" timestamp="2025-08-27T10:29:16Z" changeset="171072527" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13167983827" lat="35.1245582" lon="44.5698108" version="1" timestamp="2025-09-24T17:16:08Z" changeset="172404859" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13167983828" lat="35.1241252" lon="44.5687884" version="1" timestamp="2025-09-24T17:16:08Z" changeset="172404859" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13167986822" lat="34.8638722" lon="44.0229697" version="1" timestamp="2025-09-24T17:21:25Z" changeset="172405023" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13167986823" lat="34.8639033" lon="44.0220153" version="1" timestamp="2025-09-24T17:21:25Z" changeset="172405023" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13173351757" lat="35.6852685" lon="43.8763877" version="1" timestamp="2025-09-26T11:54:40Z" changeset="172481785" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13173351758" lat="35.6851928" lon="43.8769008" version="1" timestamp="2025-09-26T11:54:40Z" changeset="172481785" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13173419996" lat="35.7291798" lon="44.0329627" version="1" timestamp="2025-09-26T12:42:21Z" changeset="172483958" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13198684534" lat="35.9700185" lon="43.7638833" version="1" timestamp="2025-10-06T21:59:25Z" changeset="172935248" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13198711900" lat="35.9241644" lon="43.7896632" version="1" timestamp="2025-10-06T22:18:49Z" changeset="172935621" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13198755481" lat="35.9526126" lon="43.7283801" version="1" timestamp="2025-10-06T22:12:57Z" changeset="172935514" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13198767001" lat="35.9242302" lon="43.7898264" version="1" timestamp="2025-10-06T22:18:49Z" changeset="172935621" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13198787511" lat="36.0184393" lon="43.6818062" version="1" timestamp="2025-10-06T22:32:48Z" changeset="172935829" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13198787512" lat="36.0189301" lon="43.6829861" version="1" timestamp="2025-10-06T22:32:48Z" changeset="172935829" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13198787513" lat="36.0187191" lon="43.6830622" version="1" timestamp="2025-10-06T22:32:48Z" changeset="172935829" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13198854245" lat="35.7725555" lon="43.9959817" version="1" timestamp="2025-10-06T23:27:44Z" changeset="172936621" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13204639550" lat="33.4887166" lon="44.3447946" version="1" timestamp="2025-10-09T11:20:48Z" changeset="173044971" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13256644051" lat="36.0833752" lon="43.6407686" version="1" timestamp="2025-10-25T20:32:45Z" changeset="173771556" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13256644679" lat="36.0185564" lon="43.6832910" version="1" timestamp="2025-10-25T20:30:05Z" changeset="173771466" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13256644680" lat="36.0184007" lon="43.6835054" version="1" timestamp="2025-10-25T20:30:05Z" changeset="173771466" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13256644681" lat="36.0185160" lon="43.6825086" version="1" timestamp="2025-10-25T20:30:05Z" changeset="173771466" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13265059473" lat="30.8632071" lon="47.9222964" version="1" timestamp="2025-10-28T14:05:36Z" changeset="173885413" uid="4293344" user="Maytham">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13266922993" lat="31.0821583" lon="47.6265056" version="1" timestamp="2025-10-29T12:35:14Z" changeset="173927580" uid="4293344" user="Maytham">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13266922994" lat="31.0824311" lon="47.6274541" version="1" timestamp="2025-10-29T12:35:14Z" changeset="173927580" uid="4293344" user="Maytham">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13266922995" lat="31.0815582" lon="47.6253943" version="1" timestamp="2025-10-29T12:35:14Z" changeset="173927580" uid="4293344" user="Maytham">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13266922996" lat="31.0627711" lon="47.6174159" version="1" timestamp="2025-10-29T12:35:14Z" changeset="173927580" uid="4293344" user="Maytham">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13300905979" lat="30.5684650" lon="47.3351052" version="1" timestamp="2025-11-13T06:58:33Z" changeset="174589672" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13300905980" lat="30.5679747" lon="47.3350529" version="1" timestamp="2025-11-13T06:58:33Z" changeset="174589672" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13302378267" lat="30.8253554" lon="47.3298883" version="1" timestamp="2025-11-13T20:43:34Z" changeset="174622624" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13302378268" lat="30.8263103" lon="47.3298791" version="1" timestamp="2025-11-13T20:43:34Z" changeset="174622624" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13302378269" lat="30.8267678" lon="47.3299055" version="1" timestamp="2025-11-13T20:43:34Z" changeset="174622624" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13302522087" lat="30.5683280" lon="47.3152011" version="1" timestamp="2025-11-13T21:51:05Z" changeset="174624501" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13302522095" lat="30.5683995" lon="47.3177237" version="1" timestamp="2025-11-13T21:51:05Z" changeset="174624501" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13459991136" lat="35.4587910" lon="44.4205605" version="1" timestamp="2026-01-16T10:19:05Z" changeset="177291772" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13460104249" lat="31.3581934" lon="45.9642151" version="1" timestamp="2026-01-16T10:55:10Z" changeset="177293050" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13460104250" lat="31.3576961" lon="45.9641836" version="1" timestamp="2026-01-16T10:55:10Z" changeset="177293050" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13460104251" lat="31.3577752" lon="45.9648702" version="1" timestamp="2026-01-16T10:55:10Z" changeset="177293050" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13460104252" lat="31.3571462" lon="45.9652116" version="1" timestamp="2026-01-16T10:55:10Z" changeset="177293050" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13460104253" lat="31.3562842" lon="45.9647310" version="1" timestamp="2026-01-16T10:55:10Z" changeset="177293050" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13460104254" lat="31.3558487" lon="45.9655419" version="1" timestamp="2026-01-16T10:55:10Z" changeset="177293050" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13460104255" lat="31.3586858" lon="45.9629783" version="1" timestamp="2026-01-16T10:55:10Z" changeset="177293050" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13460104273" lat="31.3569879" lon="45.9643886" version="2" timestamp="2026-06-01T22:01:31Z" changeset="183520631" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13460160028" lat="32.1076919" lon="47.5494584" version="1" timestamp="2026-01-16T11:42:53Z" changeset="177294604" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13460227808" lat="30.2802202" lon="47.3624239" version="2" timestamp="2026-02-06T16:16:02Z" changeset="178195408" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="website" v="https://data.carbonmapper.org/?instruments=tan&amp;details=CH4_1B2_250m_47.36511_30.27631%3Finstruments%3Dtan%26status%3Dnot_deleted&amp;plume_id=tan20250301t081147c00s4001-B#15/30.27632/47.37049"/>
+  </node>
+  <node id="13529449278" lat="35.7964864" lon="43.2747829" version="1" timestamp="2026-02-06T15:59:41Z" changeset="178194724" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="website" v="https://data.carbonmapper.org/?datetime=2025-01-01T00%3A00%3A00.000Z%2F2026-02-12T23%3A59%3A59.999Z&amp;details=CH4_1B2_250m_43.27523_35.79685%3Fdatetime%3D2025-01-01T00%253A00%253A00.000Z%252F2026-02-12T23%253A59%253A59.999Z%26status%3Dnot_deleted&amp;plume_id=t"/>
+  </node>
+  <node id="13529449279" lat="35.7972035" lon="43.2748245" version="1" timestamp="2026-02-06T15:59:41Z" changeset="178194724" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="website" v="https://data.carbonmapper.org/?datetime=2025-01-01T00%3A00%3A00.000Z%2F2026-02-12T23%3A59%3A59.999Z&amp;details=CH4_1B2_250m_43.27523_35.79685%3Fdatetime%3D2025-01-01T00%253A00%253A00.000Z%252F2026-02-12T23%253A59%253A59.999Z%26status%3Dnot_deleted&amp;plume_id=t"/>
+  </node>
+  <node id="13529484802" lat="30.7646159" lon="47.3273756" version="1" timestamp="2026-02-06T16:16:02Z" changeset="178195408" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="website" v="https://data.carbonmapper.org/?datetime=2025-01-01T00%3A00%3A00.000Z%2F2026-02-12T23%3A59%3A59.999Z&amp;details=CH4_1B2_250m_47.32803_30.76516%3Fdatetime%3D2025-01-01T00%253A00%253A00.000Z%252F2026-02-12T23%253A59%253A59.999Z%26status%3Dnot_deleted&amp;plume_id=t"/>
+  </node>
+  <node id="13529484803" lat="30.7636303" lon="47.3272988" version="1" timestamp="2026-02-06T16:16:02Z" changeset="178195408" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="website" v="https://data.carbonmapper.org/?datetime=2025-01-01T00%3A00%3A00.000Z%2F2026-02-12T23%3A59%3A59.999Z&amp;details=CH4_1B2_250m_47.32803_30.76516%3Fdatetime%3D2025-01-01T00%253A00%253A00.000Z%252F2026-02-12T23%253A59%253A59.999Z%26status%3Dnot_deleted&amp;plume_id=t"/>
+  </node>
+  <node id="13529484810" lat="30.4429322" lon="47.6067239" version="1" timestamp="2026-02-06T16:19:30Z" changeset="178195550" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+    <tag k="website" v="https://data.carbonmapper.org/?datetime=2025-01-01T00%3A00%3A00.000Z%2F2026-02-12T23%3A59%3A59.999Z&amp;details=CH4_1B2_250m_47.60666_30.44294%3Fdatetime%3D2025-01-01T00%253A00%253A00.000Z%252F2026-02-12T23%253A59%253A59.999Z%26status%3Dnot_deleted&amp;plume_id=e"/>
+  </node>
+  <node id="13704418266" lat="30.4942475" lon="47.3185927" version="1" timestamp="2026-04-03T21:46:54Z" changeset="180831956" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704418267" lat="30.4950500" lon="47.3180437" version="1" timestamp="2026-04-03T21:46:54Z" changeset="180831956" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704418268" lat="30.4942875" lon="47.3180668" version="1" timestamp="2026-04-03T21:46:54Z" changeset="180831956" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704418269" lat="30.4950287" lon="47.3165088" version="1" timestamp="2026-04-03T21:46:54Z" changeset="180831956" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704418270" lat="30.4950402" lon="47.3159793" version="1" timestamp="2026-04-03T21:46:54Z" changeset="180831956" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704418271" lat="30.4955887" lon="47.3194888" version="1" timestamp="2026-04-03T21:46:54Z" changeset="180831956" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704418272" lat="30.4957957" lon="47.3189443" version="1" timestamp="2026-04-03T21:46:54Z" changeset="180831956" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704418273" lat="30.4970757" lon="47.3126342" version="1" timestamp="2026-04-03T21:46:54Z" changeset="180831956" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704482130" lat="33.1581820" lon="44.7865186" version="1" timestamp="2026-04-03T23:09:21Z" changeset="180833603" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704485155" lat="31.6771343" lon="47.4368221" version="1" timestamp="2026-04-03T22:54:46Z" changeset="180833340" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704485435" lat="30.4778745" lon="47.6016577" version="1" timestamp="2026-04-03T22:46:29Z" changeset="180833197" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704485436" lat="30.4765303" lon="47.6014982" version="1" timestamp="2026-04-03T22:46:29Z" changeset="180833197" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704513713" lat="33.2213775" lon="44.7671948" version="1" timestamp="2026-04-03T23:11:14Z" changeset="180833633" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704528646" lat="34.8945076" lon="43.8064296" version="1" timestamp="2026-04-03T23:21:30Z" changeset="180833811" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704528647" lat="34.8956555" lon="43.8051470" version="1" timestamp="2026-04-03T23:21:30Z" changeset="180833811" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704528648" lat="34.8963770" lon="43.8058075" version="1" timestamp="2026-04-03T23:21:30Z" changeset="180833811" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704532416" lat="32.4903552" lon="45.6620807" version="2" timestamp="2026-05-20T10:18:37Z" changeset="182920094" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704532417" lat="32.4887796" lon="45.6621857" version="2" timestamp="2026-05-20T10:18:37Z" changeset="182920094" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704555963" lat="35.7256358" lon="44.0411061" version="1" timestamp="2026-04-03T23:29:37Z" changeset="180833935" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704555964" lat="35.7255111" lon="44.0413671" version="1" timestamp="2026-04-03T23:29:37Z" changeset="180833935" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704555965" lat="35.7248090" lon="44.0409942" version="1" timestamp="2026-04-03T23:29:37Z" changeset="180833935" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704555966" lat="35.7245753" lon="44.0408734" version="1" timestamp="2026-04-03T23:29:37Z" changeset="180833935" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704557020" lat="35.6294956" lon="44.0086784" version="1" timestamp="2026-04-03T23:26:33Z" changeset="180833887" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704557021" lat="35.6288678" lon="44.0092258" version="1" timestamp="2026-04-03T23:26:33Z" changeset="180833887" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704557022" lat="35.6292552" lon="44.0105436" version="1" timestamp="2026-04-03T23:26:33Z" changeset="180833887" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704560148" lat="35.6774096" lon="44.0669996" version="1" timestamp="2026-04-03T23:28:35Z" changeset="180833922" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13704572725" lat="35.9528215" lon="43.7284983" version="1" timestamp="2026-04-03T23:32:42Z" changeset="180833982" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13731972310" lat="30.7520470" lon="47.6642361" version="1" timestamp="2026-04-15T10:16:44Z" changeset="181359028" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13731972311" lat="30.7520591" lon="47.6647440" version="1" timestamp="2026-04-15T10:16:44Z" changeset="181359028" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13731972312" lat="30.7521013" lon="47.6662926" version="1" timestamp="2026-04-15T10:16:44Z" changeset="181359028" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13731972313" lat="30.7523881" lon="47.6664156" version="1" timestamp="2026-04-15T10:16:44Z" changeset="181359028" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13753794544" lat="30.5681222" lon="47.7674843" version="2" timestamp="2026-06-15T14:06:09Z" changeset="184139876" uid="411279" user="BasrahWe">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13766694530" lat="36.9931269" lon="42.7910158" version="1" timestamp="2026-04-27T12:25:16Z" changeset="181888553" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13849013088" lat="35.4872445" lon="44.1548907" version="1" timestamp="2026-05-19T11:34:11Z" changeset="182875174" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13849013089" lat="35.4874687" lon="44.1550075" version="1" timestamp="2026-05-19T11:34:11Z" changeset="182875174" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13849013090" lat="35.4869113" lon="44.1544938" version="1" timestamp="2026-05-19T11:34:11Z" changeset="182875174" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13852126371" lat="31.3567276" lon="45.9659565" version="1" timestamp="2026-05-20T10:22:17Z" changeset="182920279" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13852195175" lat="30.4758405" lon="47.7425455" version="1" timestamp="2026-05-20T10:50:35Z" changeset="182921382" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13853615419" lat="30.4216511" lon="47.6083945" version="1" timestamp="2026-05-20T17:00:38Z" changeset="182938422" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13875651669" lat="32.2282330" lon="44.2524713" version="1" timestamp="2026-05-25T08:57:17Z" changeset="183144563" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13875651670" lat="32.2287183" lon="44.2524142" version="1" timestamp="2026-05-25T08:57:17Z" changeset="183144563" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13876620283" lat="31.6939061" lon="47.2552449" version="1" timestamp="2026-05-25T14:20:36Z" changeset="183160978" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13876620284" lat="31.6932389" lon="47.2548383" version="1" timestamp="2026-05-25T14:20:36Z" changeset="183160978" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13876714818" lat="33.4492524" lon="44.2886192" version="1" timestamp="2026-05-25T14:28:16Z" changeset="183161370" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13876756849" lat="33.0307858" lon="46.0140215" version="1" timestamp="2026-05-25T14:42:16Z" changeset="183162002" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13895171978" lat="30.8770350" lon="48.0232449" version="1" timestamp="2026-05-30T07:00:32Z" changeset="183385696" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13899959345" lat="32.4539189" lon="47.2972209" version="1" timestamp="2026-05-31T21:04:41Z" changeset="183466547" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13899959346" lat="32.4539239" lon="47.2969798" version="1" timestamp="2026-05-31T21:04:41Z" changeset="183466547" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13900471727" lat="30.4936947" lon="47.3186348" version="1" timestamp="2026-06-01T05:47:07Z" changeset="183478596" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13900502024" lat="30.6864720" lon="47.3292807" version="1" timestamp="2026-06-01T05:46:20Z" changeset="183478571" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13900502025" lat="30.6849288" lon="47.3281534" version="1" timestamp="2026-06-01T05:46:20Z" changeset="183478571" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13900530371" lat="30.4950092" lon="47.3176112" version="1" timestamp="2026-06-01T05:47:25Z" changeset="183478610" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13900539945" lat="30.4970433" lon="47.3122084" version="1" timestamp="2026-06-01T05:55:09Z" changeset="183478855" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13900549438" lat="30.2097486" lon="47.3940827" version="1" timestamp="2026-06-01T06:01:02Z" changeset="183479063" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13902316385" lat="35.6288378" lon="44.0088829" version="1" timestamp="2026-06-01T17:52:33Z" changeset="183511854" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13904704582" lat="35.5300041" lon="44.3398369" version="1" timestamp="2026-06-02T14:25:13Z" changeset="183549646" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13904705080" lat="30.6101010" lon="47.3278531" version="1" timestamp="2026-06-02T14:53:11Z" changeset="183550898" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13904705081" lat="30.6101785" lon="47.3283886" version="1" timestamp="2026-06-02T14:53:11Z" changeset="183550898" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13904705082" lat="30.6105357" lon="47.3287854" version="1" timestamp="2026-06-02T14:53:11Z" changeset="183550898" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13904707145" lat="30.6861542" lon="47.3289989" version="1" timestamp="2026-06-02T14:19:17Z" changeset="183549368" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13904716476" lat="36.0176231" lon="43.6835953" version="1" timestamp="2026-06-02T14:26:47Z" changeset="183549718" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13904748173" lat="30.6146837" lon="47.3269237" version="1" timestamp="2026-06-02T14:55:00Z" changeset="183550980" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13904761292" lat="30.7640991" lon="47.3273912" version="1" timestamp="2026-06-02T14:58:05Z" changeset="183551131" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13904761293" lat="30.7630227" lon="47.3273822" version="1" timestamp="2026-06-02T14:58:05Z" changeset="183551131" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13904791530" lat="35.9809422" lon="43.7692251" version="1" timestamp="2026-06-02T15:00:20Z" changeset="183551242" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13904810382" lat="30.6100030" lon="47.3259294" version="1" timestamp="2026-06-02T15:10:15Z" changeset="183551646" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13904810383" lat="30.6098660" lon="47.3256438" version="1" timestamp="2026-06-02T15:10:15Z" changeset="183551646" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13904839684" lat="35.4079356" lon="44.2232946" version="1" timestamp="2026-06-02T15:10:51Z" changeset="183551672" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13904839685" lat="30.5637292" lon="47.1037888" version="1" timestamp="2026-06-02T15:13:20Z" changeset="183551766" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13904844294" lat="30.7520125" lon="47.6652194" version="1" timestamp="2026-06-02T15:51:10Z" changeset="183553322" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13904844295" lat="30.7519774" lon="47.6657691" version="1" timestamp="2026-06-02T15:51:10Z" changeset="183553322" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13904844296" lat="30.7524987" lon="47.6645754" version="1" timestamp="2026-06-02T15:51:10Z" changeset="183553322" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13904844297" lat="30.7524901" lon="47.6651957" version="1" timestamp="2026-06-02T15:51:10Z" changeset="183553322" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13904844298" lat="30.7524563" lon="47.6656030" version="1" timestamp="2026-06-02T15:51:10Z" changeset="183553322" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13904857402" lat="30.3589103" lon="47.3402359" version="1" timestamp="2026-06-02T15:20:22Z" changeset="183552115" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13904950662" lat="30.7513643" lon="47.6634247" version="1" timestamp="2026-06-02T15:50:01Z" changeset="183553274" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13905017640" lat="30.5292770" lon="47.5998914" version="1" timestamp="2026-06-02T16:34:08Z" changeset="183555039" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13905017641" lat="30.5292320" lon="47.5997699" version="1" timestamp="2026-06-02T16:34:08Z" changeset="183555039" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13905017642" lat="30.5286878" lon="47.5996228" version="1" timestamp="2026-06-02T16:34:08Z" changeset="183555039" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13905017643" lat="30.5282797" lon="47.5998230" version="1" timestamp="2026-06-02T16:34:08Z" changeset="183555039" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13905017644" lat="30.5317262" lon="47.5978752" version="1" timestamp="2026-06-02T16:34:08Z" changeset="183555039" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13905042320" lat="35.6854528" lon="43.8771580" version="1" timestamp="2026-06-02T16:32:49Z" changeset="183554965" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13905042321" lat="35.6849733" lon="43.8770714" version="1" timestamp="2026-06-02T16:32:49Z" changeset="183554965" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13905692920" lat="30.2109791" lon="47.3950360" version="1" timestamp="2026-06-02T20:41:30Z" changeset="183564034" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13905699237" lat="30.4202291" lon="47.6072750" version="1" timestamp="2026-06-02T20:38:50Z" changeset="183563967" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13905711514" lat="30.4202742" lon="47.6090475" version="1" timestamp="2026-06-02T20:37:51Z" changeset="183563935" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13905712495" lat="30.4213055" lon="47.6064060" version="1" timestamp="2026-06-02T20:39:52Z" changeset="183563989" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13905876762" lat="35.6622824" lon="43.9649846" version="1" timestamp="2026-06-02T22:50:07Z" changeset="183566901" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13905919609" lat="31.7703605" lon="46.0634126" version="1" timestamp="2026-06-02T22:43:17Z" changeset="183566790" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13905919610" lat="31.7694158" lon="46.0645473" version="1" timestamp="2026-06-02T22:43:17Z" changeset="183566790" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13905935694" lat="35.9821445" lon="43.7701566" version="1" timestamp="2026-06-02T22:55:18Z" changeset="183566990" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13905936384" lat="36.0082927" lon="44.5199371" version="1" timestamp="2026-06-02T22:57:22Z" changeset="183567009" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13908228967" lat="35.2461892" lon="44.4299572" version="1" timestamp="2026-06-03T21:17:15Z" changeset="183614483" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13908242382" lat="30.4949636" lon="47.3169949" version="1" timestamp="2026-06-03T21:20:41Z" changeset="183614564" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13908247323" lat="30.6849332" lon="47.3288104" version="1" timestamp="2026-06-03T21:15:59Z" changeset="183614453" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13909499949" lat="36.8921430" lon="43.4296620" version="1" timestamp="2026-06-04T12:06:56Z" changeset="183641731" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13909509545" lat="31.6559559" lon="47.5139347" version="1" timestamp="2026-06-04T12:24:13Z" changeset="183642572" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13909509546" lat="31.6569144" lon="47.5157002" version="1" timestamp="2026-06-04T12:24:13Z" changeset="183642572" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13909509547" lat="31.6596598" lon="47.5206544" version="1" timestamp="2026-06-04T12:24:13Z" changeset="183642572" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13909509548" lat="31.6607413" lon="47.5226984" version="1" timestamp="2026-06-04T12:24:13Z" changeset="183642572" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13909509549" lat="31.9155898" lon="47.4272049" version="1" timestamp="2026-06-04T12:24:13Z" changeset="183642572" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13909511890" lat="36.9072322" lon="43.3902192" version="1" timestamp="2026-06-04T12:08:31Z" changeset="183641806" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13909518911" lat="36.7468749" lon="43.4988491" version="1" timestamp="2026-06-04T12:11:37Z" changeset="183641948" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13909530767" lat="31.9432936" lon="47.2819575" version="1" timestamp="2026-06-04T12:27:05Z" changeset="183642749" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13909551614" lat="31.5197246" lon="44.5592017" version="2" timestamp="2026-06-07T11:45:31Z" changeset="183776475" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13910956489" lat="30.2665104" lon="47.7168109" version="1" timestamp="2026-06-05T02:19:50Z" changeset="183671214" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13910956490" lat="30.2665641" lon="47.7165149" version="1" timestamp="2026-06-05T02:19:50Z" changeset="183671214" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13910956491" lat="30.2654128" lon="47.7162403" version="1" timestamp="2026-06-05T02:19:50Z" changeset="183671214" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13910956492" lat="30.2681054" lon="47.7132567" version="1" timestamp="2026-06-05T02:19:50Z" changeset="183671214" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13910957786" lat="30.3680190" lon="47.6377266" version="1" timestamp="2026-06-05T02:03:20Z" changeset="183670977" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13910957787" lat="30.3678143" lon="47.6378340" version="1" timestamp="2026-06-05T02:03:20Z" changeset="183670977" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13910957788" lat="30.3668077" lon="47.6384800" version="1" timestamp="2026-06-05T02:03:20Z" changeset="183670977" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13911665135" lat="35.2531811" lon="44.4229934" version="1" timestamp="2026-06-05T08:55:56Z" changeset="183683496" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13911763851" lat="35.6628879" lon="43.9645434" version="1" timestamp="2026-06-05T08:54:14Z" changeset="183683407" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13912001232" lat="30.1992337" lon="47.3884547" version="1" timestamp="2026-06-05T11:07:25Z" changeset="183689639" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13912001233" lat="30.1989215" lon="47.3888471" version="1" timestamp="2026-06-05T11:07:25Z" changeset="183689639" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13912001265" lat="30.3257214" lon="47.7244467" version="1" timestamp="2026-06-05T11:17:12Z" changeset="183690080" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13912001266" lat="30.3535373" lon="47.6598410" version="1" timestamp="2026-06-05T11:18:12Z" changeset="183690126" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13912001267" lat="30.3539974" lon="47.6589627" version="1" timestamp="2026-06-05T11:18:12Z" changeset="183690126" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13912027385" lat="30.1668625" lon="47.4140191" version="1" timestamp="2026-06-05T11:11:13Z" changeset="183689821" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13912039139" lat="36.2032162" lon="43.7194481" version="1" timestamp="2026-06-05T11:00:46Z" changeset="183689295" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13912060326" lat="30.1186348" lon="47.7543756" version="1" timestamp="2026-06-05T11:12:27Z" changeset="183689871" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13912068253" lat="30.2961821" lon="47.7368191" version="1" timestamp="2026-06-05T11:15:34Z" changeset="183690009" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13912743981" lat="30.5729817" lon="47.3226208" version="1" timestamp="2026-06-05T17:06:05Z" changeset="183706400" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13912875176" lat="32.2566631" lon="47.2510991" version="1" timestamp="2026-06-05T18:04:23Z" changeset="183708913" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13912875177" lat="32.2556629" lon="47.2526644" version="1" timestamp="2026-06-05T18:04:23Z" changeset="183708913" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13913047850" lat="30.2147707" lon="47.3901191" version="1" timestamp="2026-06-05T19:55:53Z" changeset="183713317" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13913047851" lat="30.2141555" lon="47.3888421" version="1" timestamp="2026-06-05T19:55:53Z" changeset="183713317" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13913047853" lat="30.2046548" lon="47.3879297" version="1" timestamp="2026-06-05T19:55:53Z" changeset="183713317" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13913047854" lat="30.2044493" lon="47.3884270" version="1" timestamp="2026-06-05T19:55:53Z" changeset="183713317" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13913047855" lat="30.2044160" lon="47.3890643" version="1" timestamp="2026-06-05T19:55:53Z" changeset="183713317" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13913047856" lat="30.2046342" lon="47.3885363" version="1" timestamp="2026-06-05T19:55:53Z" changeset="183713317" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13913111132" lat="30.8258640" lon="47.3298575" version="1" timestamp="2026-06-05T20:17:45Z" changeset="183713960" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13913932129" lat="36.7760866" lon="43.3247200" version="2" timestamp="2026-06-29T10:46:09Z" changeset="184788275" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13914004156" lat="30.5586952" lon="47.3511096" version="1" timestamp="2026-06-06T08:33:10Z" changeset="183727355" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13914004157" lat="30.5570644" lon="47.3407242" version="1" timestamp="2026-06-06T08:33:10Z" changeset="183727355" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13914024059" lat="30.9916620" lon="48.0219319" version="1" timestamp="2026-06-06T08:53:33Z" changeset="183728129" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13914024060" lat="30.9913291" lon="48.0223301" version="1" timestamp="2026-06-06T08:53:33Z" changeset="183728129" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13914024061" lat="30.9901311" lon="48.0237161" version="1" timestamp="2026-06-06T08:53:33Z" changeset="183728129" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13914027431" lat="30.4018821" lon="47.3348036" version="1" timestamp="2026-06-06T08:45:03Z" changeset="183727759" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13914027432" lat="30.4020382" lon="47.3352617" version="1" timestamp="2026-06-06T08:45:03Z" changeset="183727759" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13914027433" lat="30.4021627" lon="47.3357670" version="1" timestamp="2026-06-06T08:45:03Z" changeset="183727759" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13914028621" lat="30.4023735" lon="47.3362448" version="2" timestamp="2026-06-21T12:57:40Z" changeset="184389009" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13914028626" lat="30.4026703" lon="47.3365490" version="2" timestamp="2026-06-21T12:57:40Z" changeset="184389009" uid="7417640" user="iSumeri">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13914036487" lat="31.7923318" lon="47.0627980" version="1" timestamp="2026-06-06T09:01:57Z" changeset="183728421" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13914036488" lat="31.7920832" lon="47.0626703" version="1" timestamp="2026-06-06T09:01:57Z" changeset="183728421" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13914042341" lat="30.9292041" lon="48.0209713" version="1" timestamp="2026-06-06T09:04:15Z" changeset="183728495" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13914042342" lat="30.9291809" lon="48.0214113" version="1" timestamp="2026-06-06T09:04:15Z" changeset="183728495" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13914049171" lat="30.3139707" lon="47.3492396" version="1" timestamp="2026-06-06T09:23:41Z" changeset="183729324" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13914976698" lat="30.1087593" lon="47.4435459" version="1" timestamp="2026-06-06T17:40:25Z" changeset="183749247" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13914976699" lat="30.1085557" lon="47.4442733" version="1" timestamp="2026-06-06T17:40:25Z" changeset="183749247" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13914976700" lat="30.1086658" lon="47.4452611" version="1" timestamp="2026-06-06T17:40:25Z" changeset="183749247" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13915035371" lat="30.4876051" lon="47.6086734" version="1" timestamp="2026-06-06T17:47:33Z" changeset="183749567" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13915051501" lat="30.1089566" lon="47.4460610" version="1" timestamp="2026-06-06T17:40:25Z" changeset="183749247" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13915196042" lat="30.4250461" lon="47.4439537" version="1" timestamp="2026-06-06T19:32:12Z" changeset="183753336" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13915196043" lat="30.4248427" lon="47.4444148" version="1" timestamp="2026-06-06T19:32:12Z" changeset="183753336" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13915196044" lat="30.4251960" lon="47.4434938" version="1" timestamp="2026-06-06T19:32:12Z" changeset="183753336" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13915206024" lat="36.0989457" lon="43.6312810" version="2" timestamp="2026-06-12T08:35:49Z" changeset="184005435" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13915212011" lat="36.7313881" lon="43.2811379" version="2" timestamp="2026-06-29T10:47:13Z" changeset="184788321" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13915250480" lat="31.7310016" lon="47.4319278" version="1" timestamp="2026-06-06T19:41:31Z" changeset="183753687" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13915250481" lat="31.7332134" lon="47.4329209" version="1" timestamp="2026-06-06T19:41:31Z" changeset="183753687" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13915440396" lat="35.5538428" lon="44.2662811" version="1" timestamp="2026-06-06T22:00:20Z" changeset="183757441" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13915440397" lat="35.5572843" lon="44.2692513" version="1" timestamp="2026-06-06T22:00:20Z" changeset="183757441" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13915440398" lat="35.5570432" lon="44.2697439" version="1" timestamp="2026-06-06T22:00:20Z" changeset="183757441" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13915503905" lat="32.0948999" lon="47.4269828" version="1" timestamp="2026-06-06T22:14:09Z" changeset="183757775" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13915503906" lat="32.0946606" lon="47.4276597" version="1" timestamp="2026-06-06T22:14:09Z" changeset="183757775" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13915506274" lat="30.4780046" lon="47.7406627" version="1" timestamp="2026-06-06T23:14:31Z" changeset="183758793" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13915506280" lat="37.0821631" lon="42.5183212" version="1" timestamp="2026-06-06T23:28:03Z" changeset="183759088" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13915515982" lat="30.4543030" lon="47.6685587" version="1" timestamp="2026-06-06T22:31:37Z" changeset="183758090" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13915517920" lat="30.4559112" lon="47.6688109" version="1" timestamp="2026-06-06T22:28:45Z" changeset="183758036" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13915517921" lat="30.4573906" lon="47.6687648" version="1" timestamp="2026-06-06T22:28:45Z" changeset="183758036" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13915520522" lat="30.3410750" lon="47.6575349" version="1" timestamp="2026-06-06T22:35:52Z" changeset="183758166" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13915525284" lat="35.6781290" lon="45.0160653" version="1" timestamp="2026-06-06T23:09:15Z" changeset="183758702" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13915569948" lat="36.0066580" lon="44.5152165" version="1" timestamp="2026-06-06T23:01:37Z" changeset="183758567" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917091506" lat="36.3123976" lon="43.7544311" version="1" timestamp="2026-06-07T10:47:40Z" changeset="183774053" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917091507" lat="36.3124770" lon="43.7557591" version="1" timestamp="2026-06-07T10:47:40Z" changeset="183774053" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917091508" lat="36.3110427" lon="43.7556088" version="1" timestamp="2026-06-07T10:47:40Z" changeset="183774053" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917103164" lat="36.1298622" lon="43.7841822" version="1" timestamp="2026-06-07T10:59:35Z" changeset="183774559" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917103165" lat="36.1298447" lon="43.7842532" version="1" timestamp="2026-06-07T10:59:35Z" changeset="183774559" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917118139" lat="30.9964030" lon="46.2188490" version="1" timestamp="2026-06-07T11:04:04Z" changeset="183774740" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917143870" lat="36.1262802" lon="43.7813327" version="2" timestamp="2026-06-07T11:01:52Z" changeset="183774647" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917143871" lat="36.1298001" lon="43.7843550" version="1" timestamp="2026-06-07T10:59:35Z" changeset="183774559" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917143872" lat="36.1297871" lon="43.7844189" version="1" timestamp="2026-06-07T10:59:35Z" changeset="183774559" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917151869" lat="31.2420031" lon="45.2559117" version="1" timestamp="2026-06-07T11:08:03Z" changeset="183774900" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917151870" lat="31.2422689" lon="45.2553622" version="1" timestamp="2026-06-07T11:08:03Z" changeset="183774900" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917175266" lat="35.4167439" lon="44.1908841" version="1" timestamp="2026-06-07T11:33:50Z" changeset="183776085" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917175267" lat="35.4143810" lon="44.1939710" version="1" timestamp="2026-06-07T11:33:50Z" changeset="183776085" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917176505" lat="34.9102361" lon="43.4324447" version="1" timestamp="2026-06-07T11:57:16Z" changeset="183776892" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917176963" lat="36.1443121" lon="43.7716496" version="1" timestamp="2026-06-07T11:38:51Z" changeset="183776236" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917188441" lat="36.4585612" lon="42.6692572" version="1" timestamp="2026-06-07T11:44:40Z" changeset="183776426" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917202355" lat="30.5744561" lon="47.2813350" version="1" timestamp="2026-06-07T11:35:49Z" changeset="183776151" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917227239" lat="30.6705162" lon="46.7114765" version="1" timestamp="2026-06-07T11:53:11Z" changeset="183776750" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917243102" lat="37.1368321" lon="42.7933364" version="1" timestamp="2026-06-07T11:51:07Z" changeset="183776680" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917252113" lat="30.4143276" lon="48.0925144" version="1" timestamp="2026-06-07T12:00:11Z" changeset="183776985" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917254830" lat="33.4442971" lon="44.2615969" version="1" timestamp="2026-06-07T11:59:25Z" changeset="183776958" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917342337" lat="30.1184801" lon="47.7550323" version="1" timestamp="2026-06-07T12:30:41Z" changeset="183778271" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917377222" lat="36.7220869" lon="42.5983839" version="1" timestamp="2026-06-07T12:50:24Z" changeset="183779250" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917390794" lat="30.6084429" lon="47.3363419" version="1" timestamp="2026-06-07T12:53:15Z" changeset="183779368" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917414047" lat="30.3680227" lon="47.6142844" version="1" timestamp="2026-06-07T13:02:11Z" changeset="183779737" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917434966" lat="33.2825716" lon="44.4317122" version="1" timestamp="2026-06-07T13:15:03Z" changeset="183780313" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917438314" lat="34.0687602" lon="42.3610152" version="1" timestamp="2026-06-07T13:15:49Z" changeset="183780354" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917455285" lat="35.0018453" lon="43.4915013" version="1" timestamp="2026-06-07T13:31:05Z" changeset="183781138" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917455286" lat="35.0020721" lon="43.4910677" version="1" timestamp="2026-06-07T13:31:05Z" changeset="183781138" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13917478809" lat="35.8143962" lon="43.2567763" version="1" timestamp="2026-06-07T13:34:25Z" changeset="183781310" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13919953429" lat="33.3243638" lon="44.5711768" version="1" timestamp="2026-06-08T11:32:54Z" changeset="183824068" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13919963502" lat="33.3243525" lon="44.5714423" version="1" timestamp="2026-06-08T11:34:52Z" changeset="183824131" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13920019817" lat="35.4289145" lon="45.5617383" version="1" timestamp="2026-06-08T12:12:22Z" changeset="183825820" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13921203752" lat="30.6764389" lon="47.3279764" version="1" timestamp="2026-06-08T21:26:42Z" changeset="183848581" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13921203753" lat="30.6770061" lon="47.3287158" version="1" timestamp="2026-06-08T21:26:42Z" changeset="183848581" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13922061752" lat="36.1453957" lon="43.7588107" version="1" timestamp="2026-06-09T06:58:02Z" changeset="183859072" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13922106623" lat="32.3498572" lon="47.4282531" version="1" timestamp="2026-06-09T07:06:02Z" changeset="183859358" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13922106624" lat="32.3496821" lon="47.4284344" version="1" timestamp="2026-06-09T07:06:02Z" changeset="183859358" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13922164804" lat="30.5820058" lon="47.2325470" version="1" timestamp="2026-06-09T07:17:55Z" changeset="183859783" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13929609746" lat="32.3322490" lon="44.0916981" version="1" timestamp="2026-06-11T18:40:50Z" changeset="183985537" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13930660440" lat="35.8121733" lon="43.8349630" version="1" timestamp="2026-06-12T08:43:58Z" changeset="184005776" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13930660441" lat="35.8121386" lon="43.8350855" version="1" timestamp="2026-06-12T08:43:58Z" changeset="184005776" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13930689098" lat="32.8399379" lon="44.2924909" version="1" timestamp="2026-06-12T08:58:44Z" changeset="184006368" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13930727176" lat="30.3597453" lon="47.3212438" version="1" timestamp="2026-06-12T09:25:29Z" changeset="184007485" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13930730500" lat="30.1742776" lon="47.4069681" version="1" timestamp="2026-06-12T09:36:43Z" changeset="184007928" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13930737715" lat="30.3631115" lon="47.3322415" version="1" timestamp="2026-06-12T09:26:29Z" changeset="184007539" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13930737716" lat="30.3627321" lon="47.3325312" version="1" timestamp="2026-06-12T09:26:29Z" changeset="184007539" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13930749133" lat="30.1659427" lon="47.4165245" version="1" timestamp="2026-06-12T09:32:23Z" changeset="184007767" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13974350238" lat="31.0221322" lon="47.3280014" version="1" timestamp="2026-06-29T09:56:44Z" changeset="184785701" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13974372045" lat="35.8345902" lon="43.2214153" version="1" timestamp="2026-06-29T10:14:50Z" changeset="184786638" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13974375465" lat="31.7646583" lon="46.0449897" version="1" timestamp="2026-06-29T10:22:05Z" changeset="184787065" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13974390259" lat="36.6901069" lon="44.0715686" version="1" timestamp="2026-06-29T10:31:58Z" changeset="184787583" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13974390260" lat="36.6920030" lon="44.0697847" version="1" timestamp="2026-06-29T10:31:58Z" changeset="184787583" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13974394115" lat="36.8672003" lon="43.5200592" version="1" timestamp="2026-06-29T10:18:08Z" changeset="184786832" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13974439447" lat="34.0681674" lon="40.9865082" version="1" timestamp="2026-06-29T10:52:43Z" changeset="184788569" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13974445483" lat="35.7195267" lon="44.0339549" version="1" timestamp="2026-06-29T10:48:49Z" changeset="184788391" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13974451339" lat="35.7191487" lon="44.0331586" version="1" timestamp="2026-06-29T10:48:27Z" changeset="184788374" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13974456483" lat="30.4825193" lon="47.6085494" version="1" timestamp="2026-06-29T11:05:15Z" changeset="184789079" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13974468526" lat="32.0588868" lon="47.4435920" version="1" timestamp="2026-06-29T10:54:08Z" changeset="184788619" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="13974643340" lat="31.0761857" lon="47.2598671" version="1" timestamp="2026-06-29T12:17:39Z" changeset="184792732" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="14000930529" lat="30.3624961" lon="47.3390054" version="1" timestamp="2026-07-09T19:24:30Z" changeset="185430730" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="14084820759" lat="30.8294392" lon="47.3306967" version="1" timestamp="2026-08-10T06:14:28Z" changeset="187211791" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="14084820760" lat="30.8295359" lon="47.3283498" version="1" timestamp="2026-08-10T06:14:28Z" changeset="187211791" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="14086187472" lat="30.8289025" lon="47.3335126" version="1" timestamp="2026-08-10T20:04:29Z" changeset="187252001" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="14100624353" lat="30.2812849" lon="47.3500307" version="1" timestamp="2026-08-17T09:25:53Z" changeset="187576028" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="14100624354" lat="30.2813121" lon="47.3421271" version="1" timestamp="2026-08-17T09:25:53Z" changeset="187576028" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="14266922525" lat="31.0312725" lon="47.2837457" version="1" timestamp="2026-10-09T08:08:15Z" changeset="190238430" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="14414403029" lat="30.6646404" lon="47.3337600" version="1" timestamp="2026-11-25T01:12:10Z" changeset="192428758" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="14442745989" lat="33.4887976" lon="44.3429400" version="1" timestamp="2026-12-02T14:00:55Z" changeset="192754819" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+  <node id="14458731290" lat="33.2823208" lon="44.4318645" version="1" timestamp="2026-12-06T20:51:13Z" changeset="192937640" uid="110144" user="Rawaz">
+    <tag k="man_made" v="flare"/>
+  </node>
+
+</osm>

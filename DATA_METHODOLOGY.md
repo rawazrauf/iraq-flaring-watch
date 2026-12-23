@@ -550,3 +550,35 @@ Wells mapped as areas are reduced to their centre point. Inner rings of multipol
 
 The **Wells snapshot** workflow runs automatically once a month (1st of the month, 03:17 UTC). It can also be run any time from the repo's Actions tab ("Run workflow"), e.g. after a mapping session. Each run is a single Overpass query for all of Iraq, and it commits `data/iraq_wells.json` only if the wells or well sites changed. Live OSM mode does not fetch wells; the background always uses this snapshot.
 
+---
+
+## 10. Monthly OSM Flare Backup (`data/osm/`)
+
+**Source:** OpenStreetMap via Overpass API  
+**Tag:** `man_made=flare`, all of Iraq  
+**Schedule:** 1st of each month, 03:41 UTC (GitHub Action "Flares backup"), or on demand from the Actions tab
+
+A backup of the flare data as it stands in OSM, kept for two reasons: so vandalised or wrongly deleted flares can be checked and restored, and so anyone can download the data for their own analysis.
+
+```
+[out:xml][timeout:180];
+area["ISO3166-1"="IQ"][admin_level=2]->.iq;
+nwr["man_made"="flare"](area.iq)->.flares;
+(.flares; .flares >;);
+out meta;
+```
+
+`tools/flares_backup.py` writes:
+
+- `data/osm/iraq_flares.osm`: the Overpass response as OSM XML, with IDs, versions, timestamps, changesets, editors and the nodes of any flare drawn as a way. It opens in JOSM.
+- `data/osm/iraq_flares.geojson`: one feature per flare (Point for nodes; Polygon or LineString for ways) with OSM type, ID, link, version, timestamp, changeset and all tags. Editor names are left out of this file.
+- `data/osm/archive/YYYY-MM/`: a copy of both files for that month.
+
+Files are only rewritten when the flare data changed, so an unchanged month produces no commit. Git history keeps every earlier version as well.
+
+This backup is separate from the map's preloaded snapshot (`data/query`, section 1), which is still updated by hand as a checked baseline, so a vandalised edit in OSM can't reach the map's default view automatically.
+
+### Using it after vandalism
+
+Compare the latest backup with the current OSM data (for example by opening both in JOSM, or loading both GeoJSON files in QGIS). The `.osm` file gives the exact tags, positions and version numbers that flares had before the change. Restore through a normal OSM edit (or JOSM's reverter plugin for whole changesets), not by uploading the old file directly.
+
