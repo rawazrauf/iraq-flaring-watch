@@ -516,3 +516,37 @@ The Day/Night Band image is not corrected for moonlight, so a moonlit night wash
 If the tile cannot be read, the lunar choice is used. Around full moon the background can be up to about 12 days old. The chosen date is shown in the map attribution ("night of …").
 
 This is a background only. Bright spots include cities, roads and greenhouses as well as flares; flare locations and detections come from sections 1 and 7.
+
+---
+
+## 9. Oil Wells and Well Sites (background context, `data/iraq_wells.json`)
+
+**Source:** OpenStreetMap via Overpass API  
+**Tags:** `man_made=petroleum_well` (wells) and `industrial=wellsite` (well-site areas, usually with `landuse=industrial`)  
+**Coverage:** All of Iraq  
+**Shown:** from zoom 11, as part of the background (not a layer, not clickable)
+
+The map draws every mapped oil well as a small dot and every well site as a faint outline under the flares, so a flare can be read against the field and pad it sits on. It is context only: no figures on the site are calculated from it.
+
+### How it is generated
+
+`tools/wells_snapshot.py` runs this Overpass query and writes a compact file (wells as `[lat, lon]`, well sites as outer rings of `[lat, lon]`, rounded to 5 decimals):
+
+```
+[out:json][timeout:300];
+area["ISO3166-1"="IQ"][admin_level=2]->.iq;
+nwr["man_made"="petroleum_well"](area.iq)->.wells;
+(
+  way["industrial"="wellsite"](area.iq);
+  relation["industrial"="wellsite"](area.iq);
+)->.sites;
+.wells out center;
+.sites out geom;
+```
+
+Wells mapped as areas are reduced to their centre point. Inner rings of multipolygon well sites are dropped.
+
+### Updating
+
+Run the **Wells snapshot** workflow from the repo's Actions tab ("Run workflow"). It queries Overpass, and commits `data/iraq_wells.json` only if the wells or well sites changed. Live OSM mode does not fetch wells; the background always uses this snapshot.
+

@@ -1,0 +1,41 @@
+# Refreshes data/iraq_wells.json (oil wells + well sites from OpenStreetMap).
+# Run it from the Actions tab: "Wells snapshot" -> "Run workflow".
+# It also runs by itself whenever the snapshot script or this file changes.
+name: Wells snapshot
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - tools/wells_snapshot.py
+      - .github/workflows/wells-snapshot.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wells-snapshot-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Query Overpass
+        run: python3 tools/wells_snapshot.py
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- data/iraq_wells.json && ! git ls-files --others --exclude-standard data/ | grep -q iraq_wells.json; then
+            echo "No change to the wells snapshot."
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/iraq_wells.json
+          git commit -m "Update wells snapshot (OpenStreetMap)"
+          git push

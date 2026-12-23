@@ -485,7 +485,7 @@
                     © <a href="https://www.openstreetmap.org/copyright" target="_blank" class="hover:underline">OpenStreetMap contributors</a> <br>
                     <a href="https://www.worldbank.org/en/programs/gasflaringreduction/global-flaring-data" target="_blank" class="hover:underline text-gray-600">World Bank GGFR Global Flaring Data 2025</a>
                 </p>
-                <p class="text-[9px] text-gray-700 font-mono mt-1.5">build 2026.11.18.e</p>
+                <p class="text-[9px] text-gray-700 font-mono mt-1.5">build 2026.12.23.a</p>
             </div>
         
         </aside>
@@ -509,8 +509,8 @@
     <script>
         /* ============================================================
            Iraq Flaring Watch — iraqflaringwatch.com
-           Build: 2026.11.18.e
-           Last updated: 18 November 2026
+           Build: 2026.12.23.a
+           Last updated: 23 December 2026
            ============================================================ */
         /* ------------------------------------------------------------
            Night lights background — moon-aware date picking
@@ -904,6 +904,13 @@
             map.getPane('labelPane').style.zIndex = 450;
             map.getPane('labelPane').style.pointerEvents = 'none';
 
+            // Background context (OSM oil wells and well sites): drawn just above the basemap and
+            // BELOW every interactive layer, with pointer events off, so it can never take a click.
+            // Its own canvas is safe here only because the pane sits underneath and is click-through.
+            map.createPane('contextPane');
+            map.getPane('contextPane').style.zIndex = 250;
+            map.getPane('contextPane').style.pointerEvents = 'none';
+
             // World Bank "wasted gas" dots are large and must stay clickable even where a small
             // ALL interactive circle layers (WB, plumes, VIIRS) use the map's DEFAULT canvas
             // renderer (preferCanvas: true). This is essential: a separate L.canvas({pane:...})
@@ -1034,6 +1041,47 @@
                 satelliteLabels.addTo(map);
                 satelliteRoads.addTo(map);
             }
+
+            // ---- Background context: oil wells and well sites from OpenStreetMap ----
+            // Part of the background, not a layer: no menu entry, no legend, not clickable.
+            // man_made=petroleum_well (dots) and industrial=wellsite (outlines), from the snapshot
+            // data/iraq_wells.json (refreshed by the "Wells snapshot" GitHub Action). Loaded only the
+            // first time someone zooms in to WELLS_MIN_ZOOM, so country-level visitors never download it.
+            const WELLS_URL = 'https://raw.githubusercontent.com/rawazrauf/iraq-flaring-watch/main/data/iraq_wells.json';
+            const WELLS_MIN_ZOOM = 11;
+            const contextRenderer = L.canvas({ pane: 'contextPane', padding: 0.3 });
+            let wellsLayer = null, wellsLoading = false;
+            function buildWellsLayer(d) {
+                const group = L.layerGroup([], { attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' });
+                (d.sites || []).forEach(ring => L.polygon(ring, {
+                    renderer: contextRenderer, interactive: false,
+                    color: '#94a3b8', weight: 1, opacity: 0.9,
+                    fillColor: '#94a3b8', fillOpacity: 0.12
+                }).addTo(group));
+                (d.wells || []).forEach(ll => L.circleMarker(ll, {
+                    renderer: contextRenderer, interactive: false, radius: 2.5,
+                    color: '#1e293b', weight: 1, opacity: 0.9,
+                    fillColor: '#e2e8f0', fillOpacity: 0.9
+                }).addTo(group));
+                return group;
+            }
+            function updateWellsContext() {
+                const show = map.getZoom() >= WELLS_MIN_ZOOM;
+                if (show && !wellsLayer) {
+                    if (wellsLoading) return;
+                    wellsLoading = true;
+                    fetch(WELLS_URL)
+                        .then(r => r.ok ? r.json() : null)
+                        .then(d => { wellsLoading = false; if (d) { wellsLayer = buildWellsLayer(d); updateWellsContext(); } })
+                        .catch(() => { wellsLoading = false; });
+                    return;
+                }
+                if (!wellsLayer) return;
+                if (show && !map.hasLayer(wellsLayer)) wellsLayer.addTo(map);
+                else if (!show && map.hasLayer(wellsLayer)) map.removeLayer(wellsLayer);
+            }
+            map.on('zoomend', updateWellsContext);
+            updateWellsContext();
         
             markerClusterGroup = L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 40 });
         

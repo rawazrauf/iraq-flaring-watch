@@ -52,6 +52,7 @@ CH₄ and CO₂ plumes detected by Carbon Mapper's Tanager satellite, shown with
 
 - **Background maps** — Esri World Imagery, Esri Clarity archive, EOX Sentinel-2 cloudless, NASA night lights, Esri dark canvas, and OpenStreetMap
 - **Night lights from a recent night** — NOAA-20 VIIRS Day/Night Band imagery from the most recent night when the moon was down, so flares and city lights stand out (picked automatically from the lunar cycle and checked against the imagery)
+- **Oil wells and well sites in the background** — when you zoom in, every oil well (`man_made=petroleum_well`) and well site (`industrial=wellsite`) mapped in OpenStreetMap is drawn faintly under the flares, so you can see which field and pad each flare belongs to
 - **Satellite activity status** — each flare popup shows when NASA VIIRS last detected it burning and how often over the past 12 months; flares not seen recently get a coloured ring
 - **Flare density heatmap** — visualise concentration across Iraq's oil fields
 - **5km impact zone** — toggle safety radius buffers around each flare
@@ -78,6 +79,7 @@ CH₄ and CO₂ plumes detected by Carbon Mapper's Tanager satellite, shown with
 | Population (5km) | [WorldPop Project](https://www.worldpop.org) | 2020 UN-adjusted |
 | Emission plumes | [Carbon Mapper / Tanager](https://carbonmapper.org) | 2024–2025 |
 | Gas volumes & economics | [World Bank GGFR](https://www.worldbank.org/en/programs/gasflaringreduction/global-flaring-data) | 2012–2025 (2025 shown) |
+| Oil wells & well sites (background) | OpenStreetMap — `man_made=petroleum_well`, `industrial=wellsite` (snapshot) | Shown from zoom 11 |
 | Live fire detections | [NASA FIRMS](https://firms.modaps.eosdis.nasa.gov) — VIIRS NOAA-20 / NOAA-21 | Last 3 days |
 | Flare activity status | NASA FIRMS — VIIRS archive | Trailing 12 months, refreshed quarterly |
 | Satellite imagery | Esri, EOX (Sentinel-2 cloudless), NASA GIBS (NOAA-20 VIIRS night lights) | Various |
@@ -111,6 +113,7 @@ Full details in [DATA_METHODOLOGY.md](DATA_METHODOLOGY.md).
 | `tracker.html` | Searchable flare tracker table (test page) |
 | `data/` | Datasets the map loads: OSM flare snapshot (`query`), population, World Bank volumes, Tanager plumes, VIIRS status, tracker data |
 | `tools/` | Scripts and notebooks that regenerate the files in `data/` (see [DATA_METHODOLOGY.md](DATA_METHODOLOGY.md)) |
+| `.github/workflows/` | The "Wells snapshot" job that refreshes `data/iraq_wells.json` from OpenStreetMap |
 | `images/` | Screenshots and charts used in this README, the OSM diary post and link previews |
 | `locales/` | Translation files managed on Weblate (`en.json` is the source) |
 
