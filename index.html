@@ -1052,7 +1052,7 @@
             const contextRenderer = L.canvas({ pane: 'contextPane', padding: 0.3 });
             let wellsLayer = null, wellsLoading = false;
             function buildWellsLayer(d) {
-                const group = L.layerGroup([], { attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' });
+                const group = L.layerGroup();  // OSM is already credited in the map attribution
                 (d.sites || []).forEach(ring => L.polygon(ring, {
                     renderer: contextRenderer, interactive: false,
                     color: '#94a3b8', weight: 1, opacity: 0.9,
