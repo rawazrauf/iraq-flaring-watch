@@ -113,7 +113,7 @@ Full details in [DATA_METHODOLOGY.md](DATA_METHODOLOGY.md).
 | `tracker.html` | Searchable flare tracker table (test page) |
 | `data/` | Datasets the map loads: OSM flare snapshot (`query`), population, World Bank volumes, Tanager plumes, VIIRS status, tracker data |
 | `tools/` | Scripts and notebooks that regenerate the files in `data/` (see [DATA_METHODOLOGY.md](DATA_METHODOLOGY.md)) |
-| `.github/workflows/` | The "Wells snapshot" job that refreshes `data/iraq_wells.json` from OpenStreetMap |
+| `.github/workflows/` | The "Wells snapshot" job that refreshes `data/iraq_wells.json` from OpenStreetMap (monthly, or on demand) |
 | `images/` | Screenshots and charts used in this README, the OSM diary post and link previews |
 | `locales/` | Translation files managed on Weblate (`en.json` is the source) |
 

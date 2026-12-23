@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23 (evening)
+- The wells snapshot now refreshes automatically once a month (1st of the month), as well as on demand
+
 ## 2026-12-23 (later)
 - Wells and well sites now show only on the satellite backgrounds (High Resolution Satellite, Satellite Archive, Sentinel-2 Cloudless). Hidden on Night Lights, Dark Canvas and OpenStreetMap (which already draws well sites). Build 2026.12.23.b
 
